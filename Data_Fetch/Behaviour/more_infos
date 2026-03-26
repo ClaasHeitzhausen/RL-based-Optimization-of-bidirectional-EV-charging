@@ -1,0 +1,69 @@
+
+
+import json
+import requests
+
+
+"""
+more information of specific vehicle including manufacturer and model informationn
+"""
+
+BASE = "https://envirocar.org/api/stable"
+HEADERS = {"Accept": "application/json"}
+
+def get_json(path, params=None):
+    r = requests.get(f"{BASE}{path}", params=params, headers=HEADERS, timeout=60)
+    r.raise_for_status()
+    return r.json()
+
+def sensor_overview(sensor_id: str):
+    sensor = get_json(f"/sensors/{sensor_id}")
+    props = sensor.get("properties", {})
+
+    stats_json = get_json(f"/sensors/{sensor_id}/statistics")
+    stats = stats_json.get("statistics", [])
+
+
+    total_tracks = max((s.get("tracks", 0) for s in stats), default=0)
+    total_measurements = max((s.get("measurements", 0) for s in stats), default=0)
+
+
+    phen = []
+    for s in stats:
+        ph = s.get("phenomenon", {}) or {}
+        phen.append({
+            "name": ph.get("name"),
+            "unit": ph.get("unit"),
+            "tracks": s.get("tracks"),
+            "measurements": s.get("measurements"),
+            "min": s.get("min"),
+            "avg": s.get("avg"),
+            "max": s.get("max"),
+        })
+
+    phen_sorted = sorted(phen, key=lambda d: (d["measurements"] or 0), reverse=True)
+
+    overview = {
+        "sensor_id": props.get("id") or sensor_id,
+        "vehicle": {
+            "manufacturer": props.get("manufacturer"),
+            "model": props.get("model"),
+            "constructionYear": props.get("constructionYear"),
+            "fuelType": props.get("fuelType"),
+            "engineDisplacement": props.get("engineDisplacement"),
+            "vin": props.get("vin"),
+        },
+        "counts": {
+            "tracks_estimated": total_tracks,
+            "measurements_estimated": total_measurements,
+            "phenomenons_with_stats": len(phen),
+        },
+        "top_10_phenomenons_by_measurements": phen_sorted[:10],
+    }
+
+    return overview
+
+if __name__ == "__main__":
+    sensor_id = "57509f9ae4b09078f986a130"
+    ov = sensor_overview(sensor_id)
+    print(json.dumps(ov, indent=2, ensure_ascii=False))

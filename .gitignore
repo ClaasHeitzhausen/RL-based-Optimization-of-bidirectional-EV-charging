@@ -1,0 +1,7 @@
+
+Data_Fetch/Weather/credentials.json
+token_drive.pickle
+ee_weather_data/
+ee_weather_forecast/
+pycache/
+.gitignore.txt

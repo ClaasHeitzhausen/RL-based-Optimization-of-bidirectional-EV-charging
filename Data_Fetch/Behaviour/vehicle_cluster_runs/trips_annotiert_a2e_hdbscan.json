@@ -1,0 +1,1277 @@
+[
+  {
+    "track_id": "671f4890ce018b5b34f724f3",
+    "begin": "2024-10-28T08:17:09Z",
+    "end": "2024-10-28T08:25:52Z",
+    "length_km": 4.502151481892098,
+    "coords": {
+      "src": "csv",
+      "start_lon": 9.175515677779913,
+      "start_lat": 48.819794584997,
+      "start_time": "2024-10-28T08:17:09Z",
+      "end_lon": 9.12134773302093,
+      "end_lat": 48.81443209758106,
+      "end_time": "2024-10-28T08:25:52Z"
+    },
+    "gate_start": false,
+    "gate_end": false
+  },
+  {
+    "track_id": "671a01e5ce018b5b34f6cf7f",
+    "begin": "2024-10-24T08:14:26Z",
+    "end": "2024-10-24T08:37:37Z",
+    "length_km": 13.164035300864962,
+    "coords": {
+      "src": "csv",
+      "start_lon": 9.245607021943808,
+      "start_lat": 48.78554682557752,
+      "start_time": "2024-10-24T08:14:26Z",
+      "end_lon": 9.112637749491826,
+      "end_lat": 48.80402570007847,
+      "end_time": "2024-10-24T08:37:37Z"
+    },
+    "gate_start": false,
+    "gate_end": false
+  },
+  {
+    "track_id": "6715e623ce018b5b34f66862",
+    "begin": "2024-10-21T05:26:55Z",
+    "end": "2024-10-21T05:56:40Z",
+    "length_km": 14.38204113066461,
+    "coords": {
+      "src": "csv",
+      "start_lon": 9.248128859326243,
+      "start_lat": 48.782991115003824,
+      "start_time": "2024-10-21T05:26:55Z",
+      "end_lon": 9.112480225414618,
+      "end_lat": 48.80393218088348,
+      "end_time": "2024-10-21T05:56:40Z"
+    },
+    "gate_start": false,
+    "gate_end": false
+  },
+  {
+    "track_id": "6712868dce018b5b34f64fea",
+    "begin": "2024-10-18T16:02:07Z",
+    "end": "2024-10-18T16:15:04Z",
+    "length_km": 8.959604290169906,
+    "coords": {
+      "src": "csv",
+      "start_lon": 9.30497882521983,
+      "start_lat": 48.73526921768343,
+      "start_time": "2024-10-18T16:02:07Z",
+      "end_lon": 9.269475583097744,
+      "end_lat": 48.78339395464888,
+      "end_time": "2024-10-18T16:15:04Z"
+    },
+    "gate_start": false,
+    "gate_end": false
+  },
+  {
+    "track_id": "67117418ce018b5b34f631c5",
+    "begin": "2024-10-17T20:30:57Z",
+    "end": "2024-10-17T20:49:14Z",
+    "length_km": 12.82448281865034,
+    "coords": {
+      "src": "csv",
+      "start_lon": 9.164630874056549,
+      "start_lat": 48.81416296606004,
+      "start_time": "2024-10-17T20:30:57Z",
+      "end_lon": 9.269452948702952,
+      "end_lat": 48.78326816583474,
+      "end_time": "2024-10-17T20:49:14Z"
+    },
+    "gate_start": false,
+    "gate_end": false
+  },
+  {
+    "track_id": "67114e68ce018b5b34f6283f",
+    "begin": "2024-10-17T17:50:20Z",
+    "end": "2024-10-17T18:00:02Z",
+    "length_km": 8.813117665708065,
+    "coords": {
+      "src": "csv",
+      "start_lon": 9.116793133038904,
+      "start_lat": 48.764034242970865,
+      "start_time": "2024-10-17T17:50:20Z",
+      "end_lon": 9.112694831373133,
+      "end_lat": 48.8040182473261,
+      "end_time": "2024-10-17T18:00:02Z"
+    },
+    "gate_start": false,
+    "gate_end": false
+  },
+  {
+    "track_id": "6710e4c6ce018b5b34f60fb7",
+    "begin": "2024-10-17T10:19:45Z",
+    "end": "2024-10-17T10:52:07Z",
+    "length_km": 29.924713784792626,
+    "coords": {
+      "src": "csv",
+      "start_lon": 9.278490459546447,
+      "start_lat": 48.77522368915379,
+      "start_time": "2024-10-17T10:19:45Z",
+      "end_lon": 9.115691352635622,
+      "end_lat": 48.725687940604985,
+      "end_time": "2024-10-17T10:52:07Z"
+    },
+    "gate_start": false,
+    "gate_end": false
+  },
+  {
+    "track_id": "67100aface018b5b34f5e6e0",
+    "begin": "2024-10-16T18:50:22Z",
+    "end": "2024-10-16T18:54:37Z",
+    "length_km": 2.2484196650199593,
+    "coords": {
+      "src": "csv",
+      "start_lon": 9.253795701220655,
+      "start_lat": 48.77790929076206,
+      "start_time": "2024-10-16T18:50:22Z",
+      "end_lon": 9.27256494374114,
+      "end_lat": 48.78819880962487,
+      "end_time": "2024-10-16T18:54:37Z"
+    },
+    "gate_start": false,
+    "gate_end": false
+  },
+  {
+    "track_id": "6710092fce018b5b34f5e650",
+    "begin": "2024-10-16T18:42:43Z",
+    "end": "2024-10-16T18:43:36Z",
+    "length_km": 0.6297655200958252,
+    "coords": {
+      "src": "csv",
+      "start_lon": 9.194454350733821,
+      "start_lat": 48.790663830093955,
+      "start_time": "2024-10-16T18:42:43Z",
+      "end_lon": 9.200695629745162,
+      "end_lat": 48.794537138538615,
+      "end_time": "2024-10-16T18:43:36Z"
+    },
+    "gate_start": true,
+    "gate_end": true
+  },
+  {
+    "track_id": "671007eace018b5b34f5e4d4",
+    "begin": "2024-10-16T18:37:18Z",
+    "end": "2024-10-16T18:39:43Z",
+    "length_km": 1.6791062560528516,
+    "coords": {
+      "src": "csv",
+      "start_lon": 9.169752213930426,
+      "start_lat": 48.763685138345025,
+      "start_time": "2024-10-16T18:37:18Z",
+      "end_lon": 9.182789057251593,
+      "end_lat": 48.77557496095032,
+      "end_time": "2024-10-16T18:39:43Z"
+    },
+    "gate_start": false,
+    "gate_end": false
+  },
+  {
+    "track_id": "670e2291ce018b5b34f5ca6a",
+    "begin": "2024-10-15T08:06:37Z",
+    "end": "2024-10-15T08:29:20Z",
+    "length_km": 12.927786013469941,
+    "coords": {
+      "src": "csv",
+      "start_lon": 9.213935555890203,
+      "start_lat": 48.80018734373152,
+      "start_time": "2024-10-15T08:06:37Z",
+      "end_lon": 9.118693794925392,
+      "end_lat": 48.726209696865226,
+      "end_time": "2024-10-15T08:29:20Z"
+    },
+    "gate_start": true,
+    "gate_end": false
+  },
+  {
+    "track_id": "670d734ace018b5b34f5b87f",
+    "begin": "2024-10-14T19:38:48Z",
+    "end": "2024-10-14T19:58:41Z",
+    "length_km": 12.867439739480165,
+    "coords": {
+      "src": "csv",
+      "start_lon": 9.158355994150043,
+      "start_lat": 48.81364993751049,
+      "start_time": "2024-10-14T19:38:48Z",
+      "end_lon": 9.269420905038714,
+      "end_lat": 48.783266921527684,
+      "end_time": "2024-10-14T19:58:41Z"
+    },
+    "gate_start": false,
+    "gate_end": false
+  },
+  {
+    "track_id": "670d686fce018b5b34f5b0c6",
+    "begin": "2024-10-14T18:52:19Z",
+    "end": "2024-10-14T19:01:31Z",
+    "length_km": 9.644623868942261,
+    "coords": {
+      "src": "csv",
+      "start_lon": 9.111067087925182,
+      "start_lat": 48.74115633675247,
+      "start_time": "2024-10-14T18:52:19Z",
+      "end_lon": 9.107943655098508,
+      "end_lat": 48.8049265576808,
+      "end_time": "2024-10-14T19:01:31Z"
+    },
+    "gate_start": false,
+    "gate_end": false
+  },
+  {
+    "track_id": "670cc9f4ce018b5b34f5ae1f",
+    "begin": "2024-10-14T07:36:09Z",
+    "end": "2024-10-14T07:40:27Z",
+    "length_km": 1.1102299356473517,
+    "coords": {
+      "src": "csv",
+      "start_lon": 9.113855150447305,
+      "start_lat": 48.73126909234854,
+      "start_time": "2024-10-14T07:36:09Z",
+      "end_lon": 9.118406400005792,
+      "end_lat": 48.72595693394244,
+      "end_time": "2024-10-14T07:40:27Z"
+    },
+    "gate_start": false,
+    "gate_end": false
+  },
+  {
+    "track_id": "670cc9a0ce018b5b34f5ad99",
+    "begin": "2024-10-14T07:34:42Z",
+    "end": "2024-10-14T07:35:36Z",
+    "length_km": 0.6597668523788452,
+    "coords": {
+      "src": "csv",
+      "start_lon": 9.123110358518788,
+      "start_lat": 48.735000057114235,
+      "start_time": "2024-10-14T07:34:42Z",
+      "end_lon": 9.115381560541294,
+      "end_lat": 48.732041959439094,
+      "end_time": "2024-10-14T07:35:36Z"
+    },
+    "gate_start": false,
+    "gate_end": false
+  },
+  {
+    "track_id": "67085104ce018b5b34f4c8c6",
+    "begin": "2024-10-10T22:11:04Z",
+    "end": "2024-10-10T22:23:28Z",
+    "length_km": 14.166468358399252,
+    "coords": {
+      "src": "csv",
+      "start_lon": 9.214827778376375,
+      "start_lat": 48.795308886084754,
+      "start_time": "2024-10-10T22:11:04Z",
+      "end_lon": 9.26931419839497,
+      "end_lat": 48.783080102259646,
+      "end_time": "2024-10-10T22:23:28Z"
+    },
+    "gate_start": true,
+    "gate_end": false
+  },
+  {
+    "track_id": "67085042ce018b5b34f4c792",
+    "begin": "2024-10-10T22:07:51Z",
+    "end": "2024-10-10T22:10:44Z",
+    "length_km": 2.2048408737182617,
+    "coords": {
+      "src": "csv",
+      "start_lon": 9.18995708205433,
+      "start_lat": 48.78618028097681,
+      "start_time": "2024-10-10T22:07:51Z",
+      "end_lon": 9.212638567332263,
+      "end_lat": 48.79720681072498,
+      "end_time": "2024-10-10T22:10:44Z"
+    },
+    "gate_start": true,
+    "gate_end": true
+  },
+  {
+    "track_id": "67084d0bce018b5b34f4c5bf",
+    "begin": "2024-10-10T21:54:10Z",
+    "end": "2024-10-10T21:58:45Z",
+    "length_km": 2.5839923245498215,
+    "coords": {
+      "src": "csv",
+      "start_lon": 9.118615882420329,
+      "start_lat": 48.7258040920949,
+      "start_time": "2024-10-10T21:54:10Z",
+      "end_lon": 9.128997595013452,
+      "end_lat": 48.738547840642795,
+      "end_time": "2024-10-10T21:58:45Z"
+    },
+    "gate_start": false,
+    "gate_end": false
+  },
+  {
+    "track_id": "66fce845f1d937745a72596e",
+    "begin": "2024-10-02T06:29:20Z",
+    "end": "2024-10-02T06:51:28Z",
+    "length_km": 9.828251202692183,
+    "coords": {
+      "src": "csv",
+      "start_lon": 9.210369804026856,
+      "start_lat": 48.79957554927924,
+      "start_time": "2024-10-02T06:29:20Z",
+      "end_lon": 9.112849404673252,
+      "end_lat": 48.804061321290135,
+      "end_time": "2024-10-02T06:51:28Z"
+    },
+    "gate_start": true,
+    "gate_end": false
+  },
+  {
+    "track_id": "66e9b3e34ce3a226619be598",
+    "begin": "2024-09-17T16:52:45Z",
+    "end": "2024-09-17T17:27:01Z",
+    "length_km": 20.208360979349628,
+    "coords": {
+      "src": "csv",
+      "start_lon": 9.169326620773651,
+      "start_lat": 48.740344888339315,
+      "start_time": "2024-09-17T16:52:45Z",
+      "end_lon": 9.269447211642083,
+      "end_lat": 48.783262704172515,
+      "end_time": "2024-09-17T17:27:01Z"
+    },
+    "gate_start": false,
+    "gate_end": false
+  },
+  {
+    "track_id": "66e7e8664ce3a226619b4225",
+    "begin": "2024-09-16T08:12:13Z",
+    "end": "2024-09-16T08:17:33Z",
+    "length_km": 1.8925299349694988,
+    "coords": {
+      "src": "csv",
+      "start_lon": 9.230010178317325,
+      "start_lat": 48.79554846703074,
+      "start_time": "2024-09-16T08:12:13Z",
+      "end_lon": 9.218572142996967,
+      "end_lat": 48.79889046846166,
+      "end_time": "2024-09-16T08:17:33Z"
+    },
+    "gate_start": true,
+    "gate_end": true
+  },
+  {
+    "track_id": "66c639b80e78da39ef1fd53a",
+    "begin": "2024-08-21T19:02:04Z",
+    "end": "2024-08-21T19:04:06Z",
+    "length_km": 1.4234320982731878,
+    "coords": {
+      "src": "csv",
+      "start_lon": 9.1898208271701,
+      "start_lat": 48.78577531166204,
+      "start_time": "2024-08-21T19:02:04Z",
+      "end_lon": 9.201793599514614,
+      "end_lat": 48.79510156843887,
+      "end_time": "2024-08-21T19:04:06Z"
+    },
+    "gate_start": true,
+    "gate_end": true
+  },
+  {
+    "track_id": "66c637f70e78da39ef1fd2a4",
+    "begin": "2024-08-21T18:54:35Z",
+    "end": "2024-08-21T19:01:42Z",
+    "length_km": 4.7312698296085,
+    "coords": {
+      "src": "csv",
+      "start_lon": 9.14466426232877,
+      "start_lat": 48.7548225730276,
+      "start_time": "2024-08-21T18:54:35Z",
+      "end_lon": 9.188006600109906,
+      "end_lat": 48.783042893088094,
+      "end_time": "2024-08-21T19:01:42Z"
+    },
+    "gate_start": false,
+    "gate_end": true
+  },
+  {
+    "track_id": "66ba6a960e78da39ef11dfb1",
+    "begin": "2024-08-12T20:03:22Z",
+    "end": "2024-08-12T20:10:44Z",
+    "length_km": 2.9565912633558162,
+    "coords": {
+      "src": "csv",
+      "start_lon": 9.255071060983372,
+      "start_lat": 48.781179021746006,
+      "start_time": "2024-08-12T20:03:22Z",
+      "end_lon": 9.269565073773265,
+      "end_lat": 48.78336943220347,
+      "end_time": "2024-08-12T20:10:44Z"
+    },
+    "gate_start": false,
+    "gate_end": false
+  },
+  {
+    "track_id": "66ba68350e78da39ef11d954",
+    "begin": "2024-08-12T19:53:13Z",
+    "end": "2024-08-12T20:03:07Z",
+    "length_km": 7.307730323199312,
+    "coords": {
+      "src": "csv",
+      "start_lon": 9.191054177120458,
+      "start_lat": 48.78830835427879,
+      "start_time": "2024-08-12T19:53:13Z",
+      "end_lon": 9.254418946072205,
+      "end_lat": 48.77939624840461,
+      "end_time": "2024-08-12T20:03:07Z"
+    },
+    "gate_start": true,
+    "gate_end": false
+  },
+  {
+    "track_id": "66ba66840e78da39ef11d6ba",
+    "begin": "2024-08-12T19:46:01Z",
+    "end": "2024-08-12T19:52:57Z",
+    "length_km": 5.160388782322407,
+    "coords": {
+      "src": "csv",
+      "start_lon": 9.14470048033147,
+      "start_lat": 48.754738219943064,
+      "start_time": "2024-08-12T19:46:01Z",
+      "end_lon": 9.18963650409084,
+      "end_lat": 48.78668092454367,
+      "end_time": "2024-08-12T19:52:57Z"
+    },
+    "gate_start": false,
+    "gate_end": true
+  },
+  {
+    "track_id": "66b9aad20e78da39ef100d74",
+    "begin": "2024-08-12T06:25:18Z",
+    "end": "2024-08-12T06:58:11Z",
+    "length_km": 14.031804151751226,
+    "coords": {
+      "src": "csv",
+      "start_lon": 9.249167628691241,
+      "start_lat": 48.779429550904325,
+      "start_time": "2024-08-12T06:25:18Z",
+      "end_lon": 9.11247219890356,
+      "end_lat": 48.80394226871431,
+      "end_time": "2024-08-12T06:58:11Z"
+    },
+    "gate_start": false,
+    "gate_end": false
+  },
+  {
+    "track_id": "66b7c6830e78da39ef0f71e8",
+    "begin": "2024-08-10T19:58:55Z",
+    "end": "2024-08-10T20:24:32Z",
+    "length_km": 19.984684583240696,
+    "coords": {
+      "src": "csv",
+      "start_lon": 9.114391151815653,
+      "start_lat": 48.805754939094186,
+      "start_time": "2024-08-10T19:58:55Z",
+      "end_lon": 9.2693369431596,
+      "end_lat": 48.78331053635654,
+      "end_time": "2024-08-10T20:24:32Z"
+    },
+    "gate_start": false,
+    "gate_end": false
+  },
+  {
+    "track_id": "66b6494f0e78da39ef0f47a9",
+    "begin": "2024-08-09T16:52:27Z",
+    "end": "2024-08-09T17:21:24Z",
+    "length_km": 28.459786910028903,
+    "coords": {
+      "src": "csv",
+      "start_lon": 9.146724846214056,
+      "start_lat": 48.70978679973632,
+      "start_time": "2024-08-09T16:52:27Z",
+      "end_lon": 9.269429538398981,
+      "end_lat": 48.78330552019179,
+      "end_time": "2024-08-09T17:21:24Z"
+    },
+    "gate_start": false,
+    "gate_end": false
+  },
+  {
+    "track_id": "66b5af2b0e78da39ef0d8a3c",
+    "begin": "2024-08-09T05:54:39Z",
+    "end": "2024-08-09T06:19:24Z",
+    "length_km": 14.530329608658851,
+    "coords": {
+      "src": "csv",
+      "start_lon": 9.253869425864188,
+      "start_lat": 48.78079782341043,
+      "start_time": "2024-08-09T05:54:39Z",
+      "end_lon": 9.112252038162168,
+      "end_lat": 48.80391362974175,
+      "end_time": "2024-08-09T06:19:24Z"
+    },
+    "gate_start": false,
+    "gate_end": false
+  },
+  {
+    "track_id": "66b5aed00e78da39ef0d897a",
+    "begin": "2024-08-09T05:53:08Z",
+    "end": "2024-08-09T05:54:22Z",
+    "length_km": 0.6860643637776375,
+    "coords": {
+      "src": "csv",
+      "start_lon": 9.262100563107243,
+      "start_lat": 48.78558232109181,
+      "start_time": "2024-08-09T05:53:08Z",
+      "end_lon": 9.254838720110671,
+      "end_lat": 48.7820393505968,
+      "end_time": "2024-08-09T05:54:22Z"
+    },
+    "gate_start": false,
+    "gate_end": false
+  },
+  {
+    "track_id": "66b1b0870e78da39ef58b5a6",
+    "begin": "2024-08-06T05:11:22Z",
+    "end": "2024-08-06T05:31:06Z",
+    "length_km": 10.753752828828766,
+    "coords": {
+      "src": "csv",
+      "start_lon": 9.230016324820351,
+      "start_lat": 48.79556127827667,
+      "start_time": "2024-08-06T05:11:22Z",
+      "end_lon": 9.113310329744161,
+      "end_lat": 48.80402024764203,
+      "end_time": "2024-08-06T05:31:06Z"
+    },
+    "gate_start": true,
+    "gate_end": false
+  },
+  {
+    "track_id": "66b11e750e78da39ef58ace6",
+    "begin": "2024-08-05T18:48:09Z",
+    "end": "2024-08-05T19:01:03Z",
+    "length_km": 3.2653804122132897,
+    "coords": {
+      "src": "csv",
+      "start_lon": 9.091606587337445,
+      "start_lat": 48.78902905054062,
+      "start_time": "2024-08-05T18:48:09Z",
+      "end_lon": 9.112241445109248,
+      "end_lat": 48.80388556513935,
+      "end_time": "2024-08-05T19:01:03Z"
+    },
+    "gate_start": false,
+    "gate_end": false
+  },
+  {
+    "track_id": "66b11d030e78da39ef58a964",
+    "begin": "2024-08-05T18:41:58Z",
+    "end": "2024-08-05T18:47:49Z",
+    "length_km": 9.632744781494141,
+    "coords": {
+      "src": "csv",
+      "start_lon": 9.11393925433286,
+      "start_lat": 48.73901202948554,
+      "start_time": "2024-08-05T18:41:58Z",
+      "end_lon": 9.093441353576598,
+      "end_lat": 48.787759817757326,
+      "end_time": "2024-08-05T18:47:49Z"
+    },
+    "gate_start": false,
+    "gate_end": false
+  },
+  {
+    "track_id": "66b077b60e78da39ef57ac8d",
+    "begin": "2024-08-05T06:56:43Z",
+    "end": "2024-08-05T07:16:28Z",
+    "length_km": 9.211631108447461,
+    "coords": {
+      "src": "csv",
+      "start_lon": 9.206267769007653,
+      "start_lat": 48.80409198044549,
+      "start_time": "2024-08-05T06:56:43Z",
+      "end_lon": 9.112345265036003,
+      "end_lat": 48.8039025113568,
+      "end_time": "2024-08-05T07:16:28Z"
+    },
+    "gate_start": true,
+    "gate_end": false
+  },
+  {
+    "track_id": "66b075610e78da39ef57a6b7",
+    "begin": "2024-08-05T06:46:45Z",
+    "end": "2024-08-05T06:56:17Z",
+    "length_km": 4.638218024577945,
+    "coords": {
+      "src": "csv",
+      "start_lon": 9.251875136061571,
+      "start_lat": 48.778553260703035,
+      "start_time": "2024-08-05T06:46:45Z",
+      "end_lon": 9.209000946265629,
+      "end_lat": 48.80074572041326,
+      "end_time": "2024-08-05T06:56:17Z"
+    },
+    "gate_start": false,
+    "gate_end": true
+  },
+  {
+    "track_id": "66aa0e960e78da39ef544c61",
+    "begin": "2024-07-31T10:14:33Z",
+    "end": "2024-07-31T10:19:58Z",
+    "length_km": 1.5389031345266848,
+    "coords": {
+      "src": "csv",
+      "start_lon": 9.113104613497853,
+      "start_lat": 48.81350384093821,
+      "start_time": "2024-07-31T10:14:33Z",
+      "end_lon": 9.112449336422952,
+      "end_lat": 48.80394803986539,
+      "end_time": "2024-07-31T10:19:58Z"
+    },
+    "gate_start": false,
+    "gate_end": false
+  },
+  {
+    "track_id": "66aa085a0e78da39ef543f45",
+    "begin": "2024-07-31T09:47:58Z",
+    "end": "2024-07-31T10:11:36Z",
+    "length_km": 11.90425792525537,
+    "coords": {
+      "src": "csv",
+      "start_lon": 9.243647272400032,
+      "start_lat": 48.788181185213375,
+      "start_time": "2024-07-31T09:47:58Z",
+      "end_lon": 9.113100757822394,
+      "end_lat": 48.81351679097861,
+      "end_time": "2024-07-31T10:11:36Z"
+    },
+    "gate_start": false,
+    "gate_end": false
+  },
+  {
+    "track_id": "66aa07b10e78da39ef543dd6",
+    "begin": "2024-07-31T09:45:08Z",
+    "end": "2024-07-31T09:47:31Z",
+    "length_km": 1.4547160928249359,
+    "coords": {
+      "src": "csv",
+      "start_lon": 9.25533683816397,
+      "start_lat": 48.78244216486628,
+      "start_time": "2024-07-31T09:45:08Z",
+      "end_lon": 9.245974015088617,
+      "end_lat": 48.7850732464164,
+      "end_time": "2024-07-31T09:47:31Z"
+    },
+    "gate_start": false,
+    "gate_end": false
+  },
+  {
+    "track_id": "66a1d2910e78da39ef4ae1fd",
+    "begin": "2024-07-25T04:20:21Z",
+    "end": "2024-07-25T04:50:05Z",
+    "length_km": 15.012597368866842,
+    "coords": {
+      "src": "csv",
+      "start_lon": 9.253673082473636,
+      "start_lat": 48.78043156678539,
+      "start_time": "2024-07-25T04:20:21Z",
+      "end_lon": 9.112651455963423,
+      "end_lat": 48.80399923852084,
+      "end_time": "2024-07-25T04:50:05Z"
+    },
+    "gate_start": false,
+    "gate_end": false
+  },
+  {
+    "track_id": "66a1d23b0e78da39ef4ae17a",
+    "begin": "2024-07-25T04:18:57Z",
+    "end": "2024-07-25T04:19:47Z",
+    "length_km": 0.7875770244598389,
+    "coords": {
+      "src": "csv",
+      "start_lon": 9.264996290178047,
+      "start_lat": 48.786160463096856,
+      "start_time": "2024-07-25T04:18:57Z",
+      "end_lon": 9.256092195982385,
+      "end_lat": 48.782669332159514,
+      "end_time": "2024-07-25T04:19:47Z"
+    },
+    "gate_start": false,
+    "gate_end": false
+  },
+  {
+    "track_id": "669eb8bf0e78da39ef45b2a6",
+    "begin": "2024-07-22T19:53:21Z",
+    "end": "2024-07-22T20:19:29Z",
+    "length_km": 20.367150868381266,
+    "coords": {
+      "src": "csv",
+      "start_lon": 9.130523864419791,
+      "start_lat": 48.74057992511812,
+      "start_time": "2024-07-22T19:53:21Z",
+      "end_lon": 9.26946602453793,
+      "end_lat": 48.783302582158356,
+      "end_time": "2024-07-22T20:19:29Z"
+    },
+    "gate_start": false,
+    "gate_end": false
+  },
+  {
+    "track_id": "669e63740e78da39ef45ab26",
+    "begin": "2024-07-22T13:49:26Z",
+    "end": "2024-07-22T13:53:45Z",
+    "length_km": 1.0668589315108385,
+    "coords": {
+      "src": "csv",
+      "start_lon": 9.103583115069473,
+      "start_lat": 48.804089047872196,
+      "start_time": "2024-07-22T13:49:26Z",
+      "end_lon": 9.112374885007739,
+      "end_lat": 48.80394486710429,
+      "end_time": "2024-07-22T13:53:45Z"
+    },
+    "gate_start": false,
+    "gate_end": false
+  },
+  {
+    "track_id": "669b49360e78da39ef459472",
+    "begin": "2024-07-20T05:20:42Z",
+    "end": "2024-07-20T05:35:10Z",
+    "length_km": 11.077006968823047,
+    "coords": {
+      "src": "csv",
+      "start_lon": 9.230775856778385,
+      "start_lat": 48.78553413783004,
+      "start_time": "2024-07-20T05:20:42Z",
+      "end_lon": 9.113534501164116,
+      "end_lat": 48.81290982755537,
+      "end_time": "2024-07-20T05:35:10Z"
+    },
+    "gate_start": false,
+    "gate_end": false
+  },
+  {
+    "track_id": "669b47fd0e78da39ef45900d",
+    "begin": "2024-07-20T05:15:28Z",
+    "end": "2024-07-20T05:20:12Z",
+    "length_km": 4.266131483905017,
+    "coords": {
+      "src": "csv",
+      "start_lon": 9.257436530686782,
+      "start_lat": 48.78326732107118,
+      "start_time": "2024-07-20T05:15:28Z",
+      "end_lon": 9.236511487860518,
+      "end_lat": 48.788624132179244,
+      "end_time": "2024-07-20T05:20:12Z"
+    },
+    "gate_start": false,
+    "gate_end": false
+  },
+  {
+    "track_id": "6698267a0e78da39ef16d20c",
+    "begin": "2024-07-17T20:15:51Z",
+    "end": "2024-07-17T20:34:04Z",
+    "length_km": 13.141323844704777,
+    "coords": {
+      "src": "csv",
+      "start_lon": 9.169590455472182,
+      "start_lat": 48.76450224509833,
+      "start_time": "2024-07-17T20:15:51Z",
+      "end_lon": 9.269426604732871,
+      "end_lat": 48.78329164814204,
+      "end_time": "2024-07-17T20:34:04Z"
+    },
+    "gate_start": false,
+    "gate_end": false
+  },
+  {
+    "track_id": "6698246e0e78da39ef16cf52",
+    "begin": "2024-07-17T20:07:02Z",
+    "end": "2024-07-17T20:11:16Z",
+    "length_km": 2.6896723130206937,
+    "coords": {
+      "src": "csv",
+      "start_lon": 9.127400405285558,
+      "start_lat": 48.736293920871134,
+      "start_time": "2024-07-17T20:07:02Z",
+      "end_lon": 9.14473085397563,
+      "end_lat": 48.75471051934568,
+      "end_time": "2024-07-17T20:11:16Z"
+    },
+    "gate_start": false,
+    "gate_end": false
+  },
+  {
+    "track_id": "669639340e78da39efed5183",
+    "begin": "2024-07-16T09:11:04Z",
+    "end": "2024-07-16T09:20:31Z",
+    "length_km": 11.561537807553307,
+    "coords": {
+      "src": "csv",
+      "start_lon": 9.226532969623804,
+      "start_lat": 48.7960041873157,
+      "start_time": "2024-07-16T09:11:04Z",
+      "end_lon": 9.203486872045143,
+      "end_lat": 48.81556280127943,
+      "end_time": "2024-07-16T09:20:31Z"
+    },
+    "gate_start": true,
+    "gate_end": false
+  },
+  {
+    "track_id": "669637fd0e78da39efed4f03",
+    "begin": "2024-07-16T09:05:56Z",
+    "end": "2024-07-16T09:10:21Z",
+    "length_km": 8.544041454095394,
+    "coords": {
+      "src": "csv",
+      "start_lon": 9.255655208091182,
+      "start_lat": 48.7825660403367,
+      "start_time": "2024-07-16T09:05:56Z",
+      "end_lon": 9.23023039955932,
+      "end_lat": 48.795509831590174,
+      "end_time": "2024-07-16T09:10:21Z"
+    },
+    "gate_start": false,
+    "gate_end": false
+  },
+  {
+    "track_id": "6690e82c0e78da39efec9afe",
+    "begin": "2024-07-12T08:24:00Z",
+    "end": "2024-07-12T08:29:49Z",
+    "length_km": 2.0026452635257868,
+    "coords": {
+      "src": "csv",
+      "start_lon": 9.209431540220976,
+      "start_lat": 48.809244157746434,
+      "start_time": "2024-07-12T08:24:00Z",
+      "end_lon": 9.214116665672751,
+      "end_lat": 48.819410244728275,
+      "end_time": "2024-07-12T08:29:49Z"
+    },
+    "gate_start": true,
+    "gate_end": false
+  },
+  {
+    "track_id": "6687c72d0e78da39efe95d25",
+    "begin": "2024-07-05T10:12:49Z",
+    "end": "2024-07-05T10:28:08Z",
+    "length_km": 15.039862142885687,
+    "coords": {
+      "src": "csv",
+      "start_lon": 9.28417579387983,
+      "start_lat": 48.69758240719053,
+      "start_time": "2024-07-05T10:12:49Z",
+      "end_lon": 9.115694569562455,
+      "end_lat": 48.725658841793845,
+      "end_time": "2024-07-05T10:28:08Z"
+    },
+    "gate_start": false,
+    "gate_end": false
+  },
+  {
+    "track_id": "6687c4c90e78da39efe95751",
+    "begin": "2024-07-05T10:02:39Z",
+    "end": "2024-07-05T10:12:14Z",
+    "length_km": 6.133007842883984,
+    "coords": {
+      "src": "csv",
+      "start_lon": 9.316027831694647,
+      "start_lat": 48.72924429425407,
+      "start_time": "2024-07-05T10:02:39Z",
+      "end_lon": 9.286277403964942,
+      "end_lat": 48.70053119795804,
+      "end_time": "2024-07-05T10:12:14Z"
+    },
+    "gate_start": false,
+    "gate_end": false
+  },
+  {
+    "track_id": "66711f5c9fc9aa70a0291d8a",
+    "begin": "2024-06-18T05:46:56Z",
+    "end": "2024-06-18T05:49:20Z",
+    "length_km": 0.9892444816678763,
+    "coords": {
+      "src": "csv",
+      "start_lon": 9.118288157705274,
+      "start_lat": 48.81137614591839,
+      "start_time": "2024-06-18T05:46:56Z",
+      "end_lon": 9.113338689719697,
+      "end_lat": 48.80417172712866,
+      "end_time": "2024-06-18T05:49:20Z"
+    },
+    "gate_start": false,
+    "gate_end": false
+  },
+  {
+    "track_id": "66711d6f9fc9aa70a0291992",
+    "begin": "2024-06-18T05:38:38Z",
+    "end": "2024-06-18T05:46:31Z",
+    "length_km": 4.104799289349949,
+    "coords": {
+      "src": "csv",
+      "start_lon": 9.16952619022915,
+      "start_lat": 48.81499520599834,
+      "start_time": "2024-06-18T05:38:38Z",
+      "end_lon": 9.119213230016143,
+      "end_lat": 48.81300798909181,
+      "end_time": "2024-06-18T05:46:31Z"
+    },
+    "gate_start": false,
+    "gate_end": false
+  },
+  {
+    "track_id": "6641a79fd34bee605f4b219e",
+    "begin": "2024-05-13T05:39:33Z",
+    "end": "2024-05-13T05:46:17Z",
+    "length_km": 4.468725760221481,
+    "coords": {
+      "src": "csv",
+      "start_lon": 9.165158640542282,
+      "start_lat": 48.81481726125293,
+      "start_time": "2024-05-13T05:39:33Z",
+      "end_lon": 9.114920847882294,
+      "end_lat": 48.80756965517189,
+      "end_time": "2024-05-13T05:46:17Z"
+    },
+    "gate_start": false,
+    "gate_end": false
+  },
+  {
+    "track_id": "6641a563d34bee605f4b1e35",
+    "begin": "2024-05-13T05:30:08Z",
+    "end": "2024-05-13T05:34:17Z",
+    "length_km": 0.9862444330377468,
+    "coords": {
+      "src": "csv",
+      "start_lon": 9.181140551532218,
+      "start_lat": 48.81181005746988,
+      "start_time": "2024-05-13T05:30:08Z",
+      "end_lon": 9.17555901221931,
+      "end_lat": 48.819722584448755,
+      "end_time": "2024-05-13T05:34:17Z"
+    },
+    "gate_start": false,
+    "gate_end": false
+  },
+  {
+    "track_id": "66bdf27f0e78da39ef1b3537",
+    "begin": "2024-05-10T09:24:08Z",
+    "end": "2024-05-10T09:30:59Z",
+    "length_km": 7.657634101510047,
+    "coords": {
+      "src": "csv",
+      "start_lon": 9.090394656052933,
+      "start_lat": 48.78104963911426,
+      "start_time": "2024-05-10T09:24:08Z",
+      "end_lon": 9.129911020051237,
+      "end_lat": 48.72965717027071,
+      "end_time": "2024-05-10T09:30:59Z"
+    },
+    "gate_start": false,
+    "gate_end": false
+  },
+  {
+    "track_id": "663867b7be90d1361704da9b",
+    "begin": "2024-05-06T05:16:36Z",
+    "end": "2024-05-06T05:42:28Z",
+    "length_km": 14.703314705600935,
+    "coords": {
+      "src": "csv",
+      "start_lon": 9.218120712708478,
+      "start_lat": 48.76021175089422,
+      "start_time": "2024-05-06T05:16:36Z",
+      "end_lon": 9.118459715227766,
+      "end_lat": 48.725952162208195,
+      "end_time": "2024-05-06T05:42:28Z"
+    },
+    "gate_start": false,
+    "gate_end": false
+  },
+  {
+    "track_id": "663663a8be90d13617c87842",
+    "begin": "2024-05-04T16:34:35Z",
+    "end": "2024-05-04T16:54:26Z",
+    "length_km": 7.879799481432154,
+    "coords": {
+      "src": "csv",
+      "start_lon": 9.215948389440637,
+      "start_lat": 48.794276414830364,
+      "start_time": "2024-05-04T16:34:35Z",
+      "end_lon": 9.269441164450603,
+      "end_lat": 48.78333214571078,
+      "end_time": "2024-05-04T16:54:26Z"
+    },
+    "gate_start": true,
+    "gate_end": false
+  },
+  {
+    "track_id": "66366214be90d13617c87536",
+    "begin": "2024-05-04T16:28:00Z",
+    "end": "2024-05-04T16:34:12Z",
+    "length_km": 1.0164531894200481,
+    "coords": {
+      "src": "csv",
+      "start_lon": 9.20754075050354,
+      "start_lat": 48.802070883102715,
+      "start_time": "2024-05-04T16:28:00Z",
+      "end_lon": 9.21482873935784,
+      "end_lat": 48.795495761019126,
+      "end_time": "2024-05-04T16:34:12Z"
+    },
+    "gate_start": true,
+    "gate_end": true
+  },
+  {
+    "track_id": "66351db7be90d13617c854ba",
+    "begin": "2024-05-03T17:23:55Z",
+    "end": "2024-05-03T17:42:17Z",
+    "length_km": 8.037032694423829,
+    "coords": {
+      "src": "csv",
+      "start_lon": 9.213638926704565,
+      "start_lat": 48.79684510594072,
+      "start_time": "2024-05-03T17:23:55Z",
+      "end_lon": 9.269457309604135,
+      "end_lat": 48.78334672725411,
+      "end_time": "2024-05-03T17:42:17Z"
+    },
+    "gate_start": true,
+    "gate_end": false
+  },
+  {
+    "track_id": "66351be0be90d13617c85138",
+    "begin": "2024-05-03T17:16:05Z",
+    "end": "2024-05-03T17:22:49Z",
+    "length_km": 3.5915845907218755,
+    "coords": {
+      "src": "csv",
+      "start_lon": 9.167429907247424,
+      "start_lat": 48.81149201653898,
+      "start_time": "2024-05-03T17:16:05Z",
+      "end_lon": 9.209175751095351,
+      "end_lat": 48.79930435627506,
+      "end_time": "2024-05-03T17:22:49Z"
+    },
+    "gate_start": false,
+    "gate_end": true
+  },
+  {
+    "track_id": "66350eaebe90d13617c84d30",
+    "begin": "2024-05-03T16:19:55Z",
+    "end": "2024-05-03T16:26:28Z",
+    "length_km": 3.288302198417485,
+    "coords": {
+      "src": "csv",
+      "start_lon": 9.090405163095742,
+      "start_lat": 48.78128847448841,
+      "start_time": "2024-05-03T16:19:55Z",
+      "end_lon": 9.101059234927657,
+      "end_lat": 48.80321188968281,
+      "end_time": "2024-05-03T16:26:28Z"
+    },
+    "gate_start": false,
+    "gate_end": false
+  },
+  {
+    "track_id": "6621fc5f52da342297afbc58",
+    "begin": "2024-04-19T05:08:43Z",
+    "end": "2024-04-19T05:47:59Z",
+    "length_km": 19.96573321601606,
+    "coords": {
+      "src": "csv",
+      "start_lon": 9.271254015705729,
+      "start_lat": 48.785317720342505,
+      "start_time": "2024-04-19T05:08:43Z",
+      "end_lon": 9.112080428749323,
+      "end_lat": 48.73207742348313,
+      "end_time": "2024-04-19T05:47:59Z"
+    },
+    "gate_start": false,
+    "gate_end": false
+  },
+  {
+    "track_id": "66218bba52da342297afb9c8",
+    "begin": "2024-04-18T21:07:59Z",
+    "end": "2024-04-18T21:09:36Z",
+    "length_km": 2.190918115615845,
+    "coords": {
+      "src": "csv",
+      "start_lon": 9.2164969233113,
+      "start_lat": 48.793628485362426,
+      "start_time": "2024-04-18T21:07:59Z",
+      "end_lon": 9.236952117478014,
+      "end_lat": 48.78856220245926,
+      "end_time": "2024-04-18T21:09:36Z"
+    },
+    "gate_start": true,
+    "gate_end": false
+  },
+  {
+    "track_id": "6621888d52da342297afb769",
+    "begin": "2024-04-18T20:54:26Z",
+    "end": "2024-04-18T20:59:28Z",
+    "length_km": 3.531591217432288,
+    "coords": {
+      "src": "csv",
+      "start_lon": 9.118340189484003,
+      "start_lat": 48.81160011616605,
+      "start_time": "2024-04-18T20:54:26Z",
+      "end_lon": 9.159669896758356,
+      "end_lat": 48.81400726278562,
+      "end_time": "2024-04-18T20:59:28Z"
+    },
+    "gate_start": false,
+    "gate_end": false
+  },
+  {
+    "track_id": "662184d252da342297afb52f",
+    "begin": "2024-04-18T20:38:31Z",
+    "end": "2024-04-18T20:41:17Z",
+    "length_km": 1.206690169379115,
+    "coords": {
+      "src": "csv",
+      "start_lon": 9.10040486551275,
+      "start_lat": 48.802593317362046,
+      "start_time": "2024-04-18T20:38:31Z",
+      "end_lon": 9.112344730268253,
+      "end_lat": 48.803844104262964,
+      "end_time": "2024-04-18T20:41:17Z"
+    },
+    "gate_start": false,
+    "gate_end": false
+  },
+  {
+    "track_id": "6621836452da342297afb270",
+    "begin": "2024-04-18T20:32:23Z",
+    "end": "2024-04-18T20:37:14Z",
+    "length_km": 7.584705602645874,
+    "coords": {
+      "src": "csv",
+      "start_lon": 9.116506084950538,
+      "start_lat": 48.762175066420305,
+      "start_time": "2024-04-18T20:32:23Z",
+      "end_lon": 9.092141355598944,
+      "end_lat": 48.79406076257599,
+      "end_time": "2024-04-18T20:37:14Z"
+    },
+    "gate_start": false,
+    "gate_end": false
+  },
+  {
+    "track_id": "6621822452da342297afb04c",
+    "begin": "2024-04-18T20:27:07Z",
+    "end": "2024-04-18T20:31:50Z",
+    "length_km": 6.501568595574238,
+    "coords": {
+      "src": "csv",
+      "start_lon": 9.130551356656802,
+      "start_lat": 48.72840214119394,
+      "start_time": "2024-04-18T20:27:07Z",
+      "end_lon": 9.115566792345106,
+      "end_lat": 48.75479603136852,
+      "end_time": "2024-04-18T20:31:50Z"
+    },
+    "gate_start": false,
+    "gate_end": false
+  },
+  {
+    "track_id": "661aa2f152da3422975d3b62",
+    "begin": "2024-04-13T15:21:10Z",
+    "end": "2024-04-13T15:58:00Z",
+    "length_km": 19.54292959583949,
+    "coords": {
+      "src": "csv",
+      "start_lon": 9.111863904092782,
+      "start_lat": 48.803800878374204,
+      "start_time": "2024-04-13T15:21:10Z",
+      "end_lon": 9.269346641376615,
+      "end_lat": 48.783295839093626,
+      "end_time": "2024-04-13T15:58:00Z"
+    },
+    "gate_start": false,
+    "gate_end": false
+  },
+  {
+    "track_id": "661a1c5152da342297530cf0",
+    "begin": "2024-04-13T05:46:45Z",
+    "end": "2024-04-13T06:01:39Z",
+    "length_km": 9.5993079719277,
+    "coords": {
+      "src": "csv",
+      "start_lon": 9.208810357905483,
+      "start_lat": 48.80085001595979,
+      "start_time": "2024-04-13T05:46:45Z",
+      "end_lon": 9.111845839376615,
+      "end_lat": 48.80377424109795,
+      "end_time": "2024-04-13T06:01:39Z"
+    },
+    "gate_start": true,
+    "gate_end": false
+  },
+  {
+    "track_id": "661a1a4252da34229753080c",
+    "begin": "2024-04-13T05:37:58Z",
+    "end": "2024-04-13T05:46:01Z",
+    "length_km": 5.848107830267787,
+    "coords": {
+      "src": "csv",
+      "start_lon": 9.262485537064947,
+      "start_lat": 48.78560683084261,
+      "start_time": "2024-04-13T05:37:58Z",
+      "end_lon": 9.212217176902874,
+      "end_lat": 48.797362700195656,
+      "end_time": "2024-04-13T05:46:01Z"
+    },
+    "gate_start": false,
+    "gate_end": true
+  },
+  {
+    "track_id": "6616e18e9828af15e2720ea9",
+    "begin": "2024-04-10T18:59:14Z",
+    "end": "2024-04-10T19:11:55Z",
+    "length_km": 6.6212400467762835,
+    "coords": {
+      "src": "csv",
+      "start_lon": 9.242082309540578,
+      "start_lat": 48.788911521585796,
+      "start_time": "2024-04-10T18:59:14Z",
+      "end_lon": 9.26951340993176,
+      "end_lat": 48.783337188861395,
+      "end_time": "2024-04-10T19:11:55Z"
+    },
+    "gate_start": false,
+    "gate_end": false
+  },
+  {
+    "track_id": "6616e0b59828af15e2720cff",
+    "begin": "2024-04-10T18:55:46Z",
+    "end": "2024-04-10T18:58:46Z",
+    "length_km": 3.1170955429077147,
+    "coords": {
+      "src": "csv",
+      "start_lon": 9.207739569246769,
+      "start_lat": 48.8016271032393,
+      "start_time": "2024-04-10T18:55:46Z",
+      "end_lon": 9.234236640073266,
+      "end_lat": 48.78739081087422,
+      "end_time": "2024-04-10T18:58:46Z"
+    },
+    "gate_start": true,
+    "gate_end": false
+  },
+  {
+    "track_id": "660f88a89828af15e2347790",
+    "begin": "2024-04-05T05:14:03Z",
+    "end": "2024-04-05T05:49:16Z",
+    "length_km": 18.06012408299949,
+    "coords": {
+      "src": "csv",
+      "start_lon": 9.260938107566501,
+      "start_lat": 48.78528888430033,
+      "start_time": "2024-04-05T05:14:03Z",
+      "end_lon": 9.109838431018867,
+      "end_lat": 48.731989053494004,
+      "end_time": "2024-04-05T05:49:16Z"
+    },
+    "gate_start": false,
+    "gate_end": false
+  }
+]
